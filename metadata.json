@@ -1,0 +1,8 @@
+{
+  "name": "OFI AI Quality Dashboard",
+  "description": "A comprehensive AI-powered quality control dashboard for Cocoa and Cashew supply chains.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
